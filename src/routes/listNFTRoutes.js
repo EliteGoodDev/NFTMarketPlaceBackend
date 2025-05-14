@@ -10,7 +10,7 @@ router.get('/', listNFTController.getAllListedNFTs);
 router.post('/', listNFTController.listNewNFT);
 
 // PUT update an existing NFT listing
-router.put('/:nftId', listNFTController.updateListedNFT);
+router.put('/', listNFTController.updateListedNFT);
 
 // DELETE an NFT listing
 router.delete('/:nftId', listNFTController.deleteListedNFT);

@@ -10,9 +10,9 @@ router.get('/nft/:nftId', offerController.getOffersByNFTId);
 router.post('/', offerController.makeOffer);
 
 // PUT update an existing offer by its offer_id
-router.put('/:offerId', offerController.updateOffer);
+router.put('/', offerController.updateOffer);
 
 // DELETE an offer by its offer_id
-router.delete('/:offerId', offerController.deleteOffer);
+router.delete('/', offerController.deleteOffer);
 
 export default router; 
