@@ -2,6 +2,7 @@ import express from 'express';
 import cors from 'cors';
 import listNFTRoutes from './routes/listNFTRoutes.js';
 import offerRoutes from './routes/offerRoutes.js';
+import nftListener from './services/nftListener.js';
 
 const app = express();
 app.use(cors()); // Enable CORS for all routes
@@ -16,6 +17,9 @@ app.get('/', (req, res) => {
 // Use routes
 app.use('/api/listnft', listNFTRoutes);
 app.use('/api/offers', offerRoutes);
+
+// Start NFT listener
+nftListener.startListening();
 
 app.listen(port, () => {
   console.log(`Server is running on http://localhost:${port}`);
